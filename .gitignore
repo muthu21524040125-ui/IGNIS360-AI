@@ -1,0 +1,42 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Environment and local secrets
+.env
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / frontend
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# ML artifacts (keep folders, ignore trained weights)
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.onnx
+storage/*
+!storage/.gitkeep
+datasets/*
+!datasets/.gitkeep
